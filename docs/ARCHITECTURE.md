@@ -893,3 +893,46 @@ Go 1.27.0 기준.
 | 자산 경로 이탈 | `/__mmark/assets/../main.go` → 404 |
 | 비공개 자산 | `/__mmark/assets/help.md`, `…/github-markdown-light.css` → 404 |
 | 설정 영속화 | 설정 디렉터리에 `theme`(내용 `light`)과 `recent.json`(`{"files":[…]}`) 생성 |
+
+## 구현 구조와 검증 경로
+
+mmark
+
+
+### 실행과 구성
+
+`go.mod`, `main.go`, `assets/app.js`, `main_test.go`, `math.go`, `os_other.go`, `os_windows.go`
+
+### 코드에서 찾을 수 있는 동작
+
+| 구현 위치 | 함수 또는 타입 |
+|---|---|
+| `main.go` | `newGitHubIDs`, `main`, `watchdog`, `fatal`, `serveAsset` |
+| `assets/app.js` | `setupPolling`, `resolvedTheme`, `applyTheme`, `setupTheme`, `setupPrint` |
+| `main_test.go` | `TestGitHubIDsKeepKoreanAndDeduplicate`, `TestResolveKeepsPathsInsideBaseDir`, `TestRenderMarkdownCSPBlocksRemoteMedia`, `TestDecodeTextHandlesCommonWindowsMarkdownEncodings`, `renderMarkdownBodyForTest` |
+| `math.go` | `newMathNode`, `normalizeTableCellMath`, `parseDollarMath`, `parseBackslashMath`, `findSingleDollarClose` |
+| `os_other.go` | `attachConsole`, `fatalUI`, `canChooseMarkdownFile`, `chooseMarkdownFile` |
+| `os_windows.go` | `attachConsole`, `fatalUI`, `canChooseMarkdownFile`, `chooseMarkdownFile` |
+
+### 소스 배치
+
+추적 파일이 있는 주요 경로는 `assets/`, `docs/`입니다.
+
+### 변경 검증
+
+관련 검사는 `main_test.go`에서 확인할 수 있습니다.
+
+### 요청과 상태 변경
+
+- `assets/app.js` — 처리하는 이벤트는 `click`, `change`, `scroll`, `input`, `keydown`입니다.
+
+### 적용 문서
+
+- `docs/ARCHITECTURE.md` (895행)
+
+### 구성요소 간 처리 흐름
+
+- `assets/app.js:50` · `setupTheme` → {`applyTheme`, `renderMermaidDiagrams`} / 호출 경계 `fetch`
+- `assets/app.js:12` · 호출 경계 `fetch`, `r.json`
+
+검토 기준 커밋은 `c7b69f8d227448d6a132c48aad87593838fb4b25`입니다.
