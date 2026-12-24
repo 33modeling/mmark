@@ -8,6 +8,34 @@
 
 `.md` 파일을 열면 GitHub 스타일로 렌더링된 화면이 기본 브라우저에 뜹니다.
 
+<!-- code-structure:begin -->
+## 코드 구조
+
+![mmark · 코드 구조](./docs/code-structure.svg)
+
+[원본 SVG](./docs/code-structure.svg) · [분석 기준 `fc8e5a20c0`](https://github.com/33modeling/mmark/tree/fc8e5a20c0035ee477a2f87ae109c8bb13df634f)
+
+<details>
+<summary>그림에 표시한 경로와 근거</summary>
+
+- [`assets/app.js:403`](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L403) · [`runSearch`](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L403)
+  - [L404](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L404) 호출식 → [`cancelScheduledSearch`](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L355)
+  - [L405](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L405) 호출식 → [`clearMarks`](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L361)
+  - [L421](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L421) 호출식 → [`activate`](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L442)
+- [`assets/app.js:62`](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L62) · [`onChange`](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L62)
+  - [L64](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L64) 호출식 → [`applyTheme`](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L27)
+  - [L65](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L65) 호출식 → [`renderMermaidDiagrams`](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L307)
+- [`assets/app.js:279`](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L279) · [`setupMath`](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L279)
+  - [L280](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L280) 호출식 → [`renderProtectedMath`](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L260)
+  - [L282](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L282) 호출식 → [`protectInlineDollarMath`](https://github.com/33modeling/mmark/blob/fc8e5a20c0035ee477a2f87ae109c8bb13df634f/assets/app.js#L216)
+
+[docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md) · [docs/CODE.md](./docs/CODE.md)
+
+표시한 버전에서 확인한 경로만 발췌했습니다. 실행 순서와 조건별 분기는 해당 줄에서 확인하세요.
+
+</details>
+<!-- code-structure:end -->
+
 ## 다운로드
 
 [Releases](https://github.com/33modeling/mmark/releases/latest) 페이지에서 `mmark.exe`를 내려받으세요. 설치 과정은 없습니다.

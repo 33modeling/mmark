@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 634" width="940" height="634" role="img" aria-labelledby="title description">
+<title id="title">mmark · 코드 구조</title>
+<desc id="description">runSearch · onChange · setupMath</desc>
+<rect width="940" height="634" rx="12" fill="#f5f8fa"/>
+<path d="M24 69H916" stroke="#b8cbd4"/>
+<text x="25" y="42" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="23" font-weight="700" text-anchor="start" fill="#0f2e41">mmark</text>
+<text x="915" y="41" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="500" text-anchor="end" fill="#3c5869">Git  /  fc8e5a20c0</text>
+<rect x="24" y="150" width="342" height="56" rx="7" fill="#0d5357" stroke="#0d5357"/>
+<text x="38" y="173" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">runSearch()</text>
+<text x="38" y="195" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#c4e2ea">assets/app.js</text>
+<text x="354" y="174" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#b0eadf">FN</text>
+<path d="M366 178 H397 M397 112 V244" stroke="#0b7774" stroke-width="2" fill="none"/>
+<circle cx="397" cy="178" r="3.5" fill="#0b7774"/>
+<path d="M397 112H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 107l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="103" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">호출식</text>
+<rect x="526" y="84" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="107" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">cancelScheduledSearch()</text>
+<text x="540" y="129" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">assets/app.js</text>
+<text x="904" y="108" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M397 178H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 173l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="169" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">호출식</text>
+<rect x="526" y="150" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="173" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">clearMarks()</text>
+<text x="540" y="195" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">assets/app.js</text>
+<text x="904" y="174" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M397 244H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 239l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="235" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">호출식</text>
+<rect x="526" y="216" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="239" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">activate()</text>
+<text x="540" y="261" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">assets/app.js</text>
+<text x="904" y="240" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M24 286H916" stroke="#cedae0" stroke-dasharray="3 5"/>
+<rect x="24" y="333" width="342" height="56" rx="7" fill="#0d5357" stroke="#0d5357"/>
+<text x="38" y="356" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">onChange()</text>
+<text x="38" y="378" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#c4e2ea">assets/app.js</text>
+<text x="354" y="357" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#b0eadf">FN</text>
+<path d="M366 361 H397 M397 328 V394" stroke="#0b7774" stroke-width="2" fill="none"/>
+<circle cx="397" cy="361" r="3.5" fill="#0b7774"/>
+<path d="M397 328H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 323l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="319" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">호출식</text>
+<rect x="526" y="300" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="323" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">applyTheme()</text>
+<text x="540" y="345" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">assets/app.js</text>
+<text x="904" y="324" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M397 394H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 389l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="385" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">호출식</text>
+<rect x="526" y="366" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="389" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">renderMermaidDiagrams()</text>
+<text x="540" y="411" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">assets/app.js</text>
+<text x="904" y="390" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M24 436H916" stroke="#cedae0" stroke-dasharray="3 5"/>
+<rect x="24" y="483" width="342" height="56" rx="7" fill="#0d5357" stroke="#0d5357"/>
+<text x="38" y="506" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">setupMath()</text>
+<text x="38" y="528" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#c4e2ea">assets/app.js</text>
+<text x="354" y="507" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#b0eadf">FN</text>
+<path d="M366 511 H397 M397 478 V544" stroke="#0b7774" stroke-width="2" fill="none"/>
+<circle cx="397" cy="511" r="3.5" fill="#0b7774"/>
+<path d="M397 478H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 473l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="469" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">호출식</text>
+<rect x="526" y="450" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="473" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">renderProtectedMath()</text>
+<text x="540" y="495" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">assets/app.js</text>
+<text x="904" y="474" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M397 544H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 539l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="535" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">호출식</text>
+<rect x="526" y="516" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="539" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">protectInlineDollarMath()</text>
+<text x="540" y="561" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">assets/app.js</text>
+<text x="904" y="540" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M24 586H916" stroke="#b8cbd4"/>
+<text x="24" y="615" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#3e5968">주요 경로 발췌  ·  화살표는 각 행에 적힌 관계를 나타냅니다.</text>
+<text x="915" y="615" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="500" text-anchor="end" fill="#3e5968">33modeling</text>
+</svg>
