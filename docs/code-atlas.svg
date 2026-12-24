@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="label" width="1000" height="771" viewBox="0 0 1000 771" font-family="DejaVu Sans Mono, Noto Sans CJK KR, monospace"><title id="label">mmark · 유지보수 점검</title><rect width="100%" height="100%" rx="12" fill="#f4f8fa"/>
+<text x="28" y="40" fill="#152f45" font-size="23" font-weight="650">mmark</text>
+<text x="797" y="39" fill="#425e70" font-size="17" font-weight="450">Git / 12a0ea5cda</text>
+<path d="M28 60L972 60" stroke="#b8ccd5" stroke-width="1.8"/>
+<text x="28" y="94" fill="#05635d" font-size="16" font-weight="650">01</text>
+<text x="75" y="94" fill="#152f45" font-size="19" font-weight="650">입출력 관련 코드 위치</text>
+<rect x="28" y="111" width="226" height="96" rx="6" fill="#deeeef"/>
+<text x="40" y="136" fill="#05635d" font-size="15" font-weight="650">입력</text>
+<text x="40" y="164" fill="#152f45" font-size="17" font-weight="650">input</text>
+<text x="40" y="190" fill="#425e70" font-size="15" font-weight="450">main.go · L151</text>
+<rect x="267" y="111" width="226" height="96" rx="6" fill="#e2ebf4"/>
+<text x="279" y="136" fill="#05635d" font-size="15" font-weight="650">처리</text>
+<text x="279" y="164" fill="#152f45" font-size="17" font-weight="650">buildThemeCSS</text>
+<text x="279" y="190" fill="#425e70" font-size="15" font-weight="450">main.go · L205</text>
+<rect x="506" y="111" width="226" height="96" rx="6" fill="#deeeef"/>
+<text x="518" y="136" fill="#05635d" font-size="15" font-weight="650">저장</text>
+<text x="518" y="171" fill="#425e70" font-size="16" font-weight="450">근거 미확인</text>
+<rect x="745" y="111" width="226" height="96" rx="6" fill="#e2ebf4"/>
+<text x="757" y="136" fill="#05635d" font-size="15" font-weight="650">출력</text>
+<text x="757" y="164" fill="#152f45" font-size="17" font-weight="650">renderer</text>
+<text x="757" y="190" fill="#425e70" font-size="15" font-weight="450">main.go · L40</text>
+<text x="28" y="244" fill="#05635d" font-size="16" font-weight="650">02</text>
+<text x="75" y="244" fill="#152f45" font-size="19" font-weight="650">주요 구문 순서   /   app.js  ·  setupToc</text>
+<path d="M164 267L164 465" stroke="#05635d" stroke-width="1.8"/>
+<text x="43" y="288" fill="#425e70" font-size="16" font-weight="450">L89</text>
+<path d="M165 282L244 282" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 282l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="277" fill="#05635d" font-size="12" font-weight="450">호출</text>
+<text x="266" y="288" fill="#152f45" font-size="17" font-weight="650">filter()</text>
+<text x="43" y="321" fill="#425e70" font-size="16" font-weight="450">L89</text>
+<path d="M165 315L244 315" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 315l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="310" fill="#05635d" font-size="12" font-weight="450">호출</text>
+<text x="266" y="321" fill="#152f45" font-size="17" font-weight="650">call()</text>
+<text x="43" y="354" fill="#425e70" font-size="16" font-weight="450">L94</text>
+<path d="M165 348L244 348" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 348l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="343" fill="#05635d" font-size="12" font-weight="450">호출</text>
+<text x="266" y="354" fill="#152f45" font-size="17" font-weight="650">createElement()</text>
+<text x="43" y="387" fill="#425e70" font-size="16" font-weight="450">L106</text>
+<path d="M165 381L244 381" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 381l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="376" fill="#05635d" font-size="12" font-weight="450">호출</text>
+<text x="266" y="387" fill="#152f45" font-size="17" font-weight="650">appendChild()</text>
+<text x="43" y="420" fill="#425e70" font-size="16" font-weight="450">L111</text>
+<path d="M165 414L244 414" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 414l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="409" fill="#05635d" font-size="12" font-weight="450">호출</text>
+<text x="266" y="420" fill="#152f45" font-size="17" font-weight="650">addEventListener()</text>
+<text x="43" y="453" fill="#425e70" font-size="16" font-weight="450">L135</text>
+<path d="M165 447L244 447" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 447l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="442" fill="#05635d" font-size="12" font-weight="450">호출</text>
+<text x="266" y="453" fill="#152f45" font-size="17" font-weight="650">updateActive()</text>
+<text x="28" y="517" fill="#05635d" font-size="16" font-weight="650">07</text>
+<text x="75" y="517" fill="#152f45" font-size="19" font-weight="650">빌드와 실행 설정 발췌</text>
+<text x="52" y="548" fill="#425e70" font-size="16" font-weight="450">go.mod · L1</text>
+<text x="575" y="548" fill="#05635d" font-size="16" font-weight="650">go.mod</text>
+<text x="52" y="578" fill="#425e70" font-size="16" font-weight="450">.github/workflows/release.yml · L1</text>
+<text x="575" y="578" fill="#05635d" font-size="16" font-weight="650">Actions</text>
+<text x="52" y="608" fill="#425e70" font-size="16" font-weight="450">.github/workflows/release.yml · L14</text>
+<text x="575" y="608" fill="#05635d" font-size="16" font-weight="650">actions/checkout</text>
+<path d="M28 646L972 646" stroke="#b8ccd5" stroke-width="1.8"/>
+<text x="32" y="678" fill="#425e70" font-size="16" font-weight="450">테스트 후보</text>
+<text x="32" y="712" fill="#152f45" font-size="24" font-weight="650">1</text>
+<text x="270" y="678" fill="#425e70" font-size="16" font-weight="450">순환 그룹</text>
+<text x="270" y="712" fill="#152f45" font-size="24" font-weight="650">0</text>
+<text x="508" y="678" fill="#425e70" font-size="16" font-weight="450">동일 파일 그룹</text>
+<text x="508" y="712" fill="#152f45" font-size="24" font-weight="650">0</text>
+<text x="746" y="678" fill="#425e70" font-size="16" font-weight="450">80줄 초과 함수</text>
+<text x="746" y="712" fill="#a44019" font-size="24" font-weight="650">1</text>
+<text x="30" y="747" fill="#425e70" font-size="16" font-weight="450">정적 분석 발췌 · 호출 순서는 분기, 비동기 실행과 중첩 호출에 따라 달라질 수 있습니다.</text>
+</svg>
