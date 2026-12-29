@@ -30,3 +30,23 @@
 2. 커밋하고 push한 뒤 `git ls-remote origin HEAD`가 내 커밋과 같은지 확인했다.
 3. 보고에 바뀐 점, 실행한 명령과 결과, 하지 못한 확인을 적었다.
 <!-- repo-navigation:end -->
+
+<!-- local-model:begin -->
+## 로컬 모델에 맡겨 볼 일
+
+새 PC에서 Muse Glimmer 30B나 Qwen4-35B-A3B 같은 로컬 모델로 작업할 때 이 목록에서 고른다. 두 모델은 글과 이미지를 읽고 글만 쓴다. 이 저장소에서 돌려 본 기록은 아직 없으니(2026-12-29) 한 번에 한 가지만 맡기고, 위 규칙과 검사로 결과를 확인한다.
+
+- `math.go`의 `parseDollarMath`에서 금액 표기와 수식을 구분하지 못하는 입력 찾기와 `main_test.go`에 시험 추가
+- `math.go`의 `parseBackslashMath`에서 닫히지 않은 수식과 표 안 수식 처리 점검
+- `main.go`의 UTF-16·CP949 판별에서 짧은 한글 파일이 깨지는 사례를 `main_test.go`로 확인
+- `main.go`의 한글 제목 앵커에서 같은 제목과 기호가 있는 경우 링크 점검
+- `assets/app.js`의 본문 검색에서 굵은 글씨나 링크로 나뉜 낱말을 놓치는 경우 찾기
+- `assets/help.md`와 `docs/USAGE.md`의 기능·실행 방법 차이 찾기
+- 어두운 화면 캡처를 읽고 표·코드·수식의 글자색 문제를 찾아 `assets/github-markdown-dark.css` 고치기
+
+로컬 모델만으로 안 되는 일:
+
+- Windows에서 실행 파일과 파일 연결 확인
+- 실제 프린터·PDF 인쇄 결과 확인
+- 실행 파일 빌드 배포와 서명
+<!-- local-model:end -->
