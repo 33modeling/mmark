@@ -9,27 +9,27 @@
 `.md` 파일을 열면 GitHub 스타일로 렌더링된 화면이 기본 브라우저에 뜹니다.
 
 <!-- code-structure:begin -->
-## 코드 구조
+## 아키텍처
 
 [**데이터 흐름 · 변경 영향 · 테스트 · 유지보수 보기 →**](./docs/code-atlas.md)
 
-![mmark · 코드 구조](./docs/code-structure.svg)
+![mmark · 아키텍처](./docs/code-structure.svg)
 
-[원본 SVG](./docs/code-structure.svg) · [분석 기준 `12a0ea5cda`](https://github.com/33modeling/mmark/tree/12a0ea5cda9b9c8ba2b46daba796f4295284e818)
+[원본 SVG](./docs/code-structure.svg) · [분석 기준 `2a3c6f36a8`](https://github.com/33modeling/mmark/tree/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840)
 
 <details>
 <summary>그림에 표시한 경로와 근거</summary>
 
-- [`assets/app.js:403`](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L403) · [`runSearch`](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L403)
-  - [L404](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L404) 호출식 → [`cancelScheduledSearch`](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L355)
-  - [L405](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L405) 호출식 → [`clearMarks`](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L361)
-  - [L421](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L421) 호출식 → [`activate`](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L442)
-- [`assets/app.js:62`](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L62) · [`onChange`](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L62)
-  - [L64](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L64) 호출식 → [`applyTheme`](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L27)
-  - [L65](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L65) 호출식 → [`renderMermaidDiagrams`](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L307)
-- [`assets/app.js:279`](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L279) · [`setupMath`](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L279)
-  - [L280](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L280) 호출식 → [`renderProtectedMath`](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L260)
-  - [L282](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L282) 호출식 → [`protectInlineDollarMath`](https://github.com/33modeling/mmark/blob/12a0ea5cda9b9c8ba2b46daba796f4295284e818/assets/app.js#L216)
+- [`assets/app.js:403`](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L403) · [`runSearch`](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L403)
+  - [L404](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L404) 호출식 → [`cancelScheduledSearch`](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L355)
+  - [L405](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L405) 호출식 → [`clearMarks`](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L361)
+  - [L421](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L421) 호출식 → [`activate`](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L442)
+- [`assets/app.js:62`](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L62) · [`onChange`](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L62)
+  - [L64](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L64) 호출식 → [`applyTheme`](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L27)
+  - [L65](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L65) 호출식 → [`renderMermaidDiagrams`](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L307)
+- [`assets/app.js:279`](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L279) · [`setupMath`](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L279)
+  - [L280](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L280) 호출식 → [`renderProtectedMath`](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L260)
+  - [L282](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L282) 호출식 → [`protectInlineDollarMath`](https://github.com/33modeling/mmark/blob/2a3c6f36a8ace0edb0df8b261a1466c0f9bee840/assets/app.js#L216)
 
 [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md) · [docs/CODE.md](./docs/CODE.md)
 
